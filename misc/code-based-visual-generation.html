@@ -30,23 +30,24 @@
     Blog of discussion: <a href="https://nvlabs.github.io/Sana/Can-LLMs-Replace-Video-Diffusion/#visual-priors">Can-LLMs-Replace-Video-Diffusion</a>
     </p>
 
-    <p>In my view, code-based is a combination of Computer Graphics (CG) and LLM perception and reasoning. The difference between before and now is that, previously certain CG visuals are too tiresome or complicated to be produced. That complexity was assumed for a long time and people rarely questioned that, until recently LLMs unlock the potential of CG-based approach.
+    <p>In my view, code-based is a combination of Computer Graphics (CG) and LLM perception and reasoning. The difference between before and now is that, previously certain CG visuals are too tiresome or complicated to be produced. This complexity was assumed for a long time and people rarely questioned that, until recently LLMs unlock the potential of CG-based approach.
     </p>
 
-    <p>CG-based, or code-based, can be viewed as bottom-up approach. Bottom-up means, the decomposition of the underlying world is first analysed, and this knowledge gets encoded in CG programs -- Blender, Game Engine, etc. Then, LLM searches the possible combination based on the (currently) fixed decomposition, and the speed is shortened enough to raise attention. While the LLM internally goes through the statistical learning approach, this pipeline itself remains bottom-up, scripted.
+    <p>CG-based, or code-based, can be viewed as a bottom-up approach. Bottom-up means, the decomposition of the underlying world is first analysed, and the knowledge of decomposition gets encoded into CG programs -- Blender, Game Engine, etc. Then, LLM searches the possible combination based on the (currently) fixed decomposition, and the speed of CG + LLM generation is shortened enough to raise community attention. While the LLM internally goes through the statistical learning approach, this pipeline itself remains bottom-up, scripted.
     </p>
 
-    <p>DiT -- or diffusion-based -- approach is closer to a top-down based approach. It is top-down because a relevant training dataset has to be build in the first place. Extremely speaking, this is a giant look-up table. One could argue that, DiT has emergent ability after large-scale training and can generate novel visuals. 
-    Personally, I think this is because the model has discover a decomposition itself, [need reference to existing works] such that unseen visual generation can be
-    broken down into existing high-dimensional patterns from the training dataset. 
+    <p>DiT -- or diffusion-based -- approach is closer to a top-down based approach. It is top-down because a relevant training dataset has to be build in the first place, and extremely speaking, this is a giant look-up table. One could argue that, DiT has emergent ability after large-scale training and can generate novel visuals. 
+    Personally, I think this is because the model has discovered a decomposition itself, [reference to existing works?] such that unseen visual generation can break down into existing high-dimensional patterns from the training dataset. 
     Hypothetically, this means diffusion can learn difficult decomposition that the current CG representation fail to capture.
     </p>
 
-    <p>In fact, we could classify the patterns that the DiT needs to learn into CG-representable and CG-unrepresentable. We might need to define a sensible threshold (or budget) in order to maintain this boundary. But even if we could draw this boundary, it is still unclear yet [reference?] whether the CG-unrepresentable patterns remain the consistent across different seeds, different optimisers and different model architectures. All we know is that there are certain patterns cannot currently be generated via CG yet, either due to limited representation or complexity even beyond LLM-level.
+    <p>In fact, we could classify the patterns that the DiT needs to learn into CG-representable and CG-unrepresentable. We might need to define a sensible threshold (or budget) in order to maintain this boundary. But even if we could draw this boundary, it remains unclear yet [reference?] whether within the CG-unrepresentable patterns there is a consistent structure across different diffusion models. Specifically, within the patterns that CG + LLM cannot render easily,
+    with different training objectives, optimisers, DiT architectures and initial seeds, will DiT consistently discover certain interesting pattern?
+    <!-- All we know is that there are certain patterns cannot currently be generated via CG yet, either due to limited representation or complexity even beyond LLM-level. -->
     </p>
 
     <p>
-    Can we use the diffusion to guide CG representation design, i.e. diffusion acting as a representation discovery mechanism? Or the current CG improvement pace is already optimal, without the detour via diffusion?
+    A further question would be, can we use the diffusion to guide CG representation design, i.e. diffusion acting as a representation discovery mechanism? Or the current CG improvement pace is already optimal, and there is no need to take the detour via diffusion?
     </p>
 
     End of draft
