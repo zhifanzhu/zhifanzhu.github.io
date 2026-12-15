@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My view on the emergent code-based visual generation | Zhifan Zhu</title>
+  <style>
+    body {
+      max-width: 42em;
+      margin: 2em auto;
+      padding: 0 20px;
+      font: 18px/1.6 Arial, sans-serif;
+      color: #222;
+    }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(1.8em, 5vw, 2.2em); margin-bottom: 0.3em; }
+    h2 { font-size: 1.35em; margin-top: 1.6em; }
+    header p { margin-top: 0; color: #555; }
+    a { color: #1549ae; text-underline-offset: 0.15em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>My view on the emergent code-based visual generation</h1>
+      <p><a href="../index.html">Zhifan Zhu</a> · <time datetime="2026-12-15">December 15, 2026</time> · Draft</p>
+    </header>
+
+    <p>
+    Blog of discussion: <a href="https://nvlabs.github.io/Sana/Can-LLMs-Replace-Video-Diffusion/#visual-priors">Can-LLMs-Replace-Video-Diffusion</a>
+    </p>
+
+    <p>In my view, code-based is a combination of Computer Graphics (CG) and LLM perception and reasoning. The difference between before and now is that, previously certain CG visuals are too tiresome or complicated to be produced. That complexity was assumed for a long time and people rarely questioned that, until recently LLMs unlock the potential of CG-based approach.
+    </p>
+
+    <p>CG-based, or code-based, can be viewed as bottom-up approach. Bottom-up means, the decomposition of the underlying world is first analysed, and this knowledge gets encoded in CG programs -- Blender, Game Engine, etc. Then, LLM searches the possible combination based on the (currently) fixed decomposition, and the speed is shortened enough to raise attention. While the LLM internally goes through the statistical learning approach, this pipeline itself remains bottom-up, scripted.
+    </p>
+
+    <p>DiT -- or diffusion-based -- approach is closer to a top-down based approach. It is top-down because a relevant training dataset has to be build in the first place. Extremely speaking, this is a giant look-up table. One could argue that, DiT has emergent ability after large-scale training and can generate novel visuals. 
+    Personally, I think this is because the model has discover a decomposition itself, [need reference to existing works] such that unseen visual generation can be
+    broken down into existing high-dimensional patterns from the training dataset. 
+    Hypothetically, this means diffusion can learn difficult decomposition that the current CG representation fail to capture.
+    </p>
+
+    <p>In fact, we could classify the patterns that the DiT needs to learn into CG-representable and CG-unrepresentable. We might need to define a sensible threshold (or budget) in order to maintain this boundary. But even if we could draw this boundary, it is still unclear yet [reference?] whether the CG-unrepresentable patterns remain the consistent across different seeds, different optimisers and different model architectures. All we know is that there are certain patterns cannot currently be generated via CG yet, either due to limited representation or complexity even beyond LLM-level.
+    </p>
+
+    <p>
+    Can we use the diffusion to guide CG representation design, i.e. diffusion acting as a representation discovery mechanism? Or the current CG improvement pace is already optimal, without the detour via diffusion?
+    </p>
+
+    End of draft
+
+  </main>
+</body>
+</html>
